@@ -30,10 +30,10 @@ calamares-settings-debian
 firefox-esr
 libreoffice
 vlc
-xed
+gnome-text-editor
 gnome-calculator
 drawing
-pix
+eog
 gnome-screenshot
 cheese
 gnome-calendar
@@ -222,9 +222,9 @@ rename() {
   sed -i "/^\[Desktop Entry\]/,/^\[Desktop Action/{/^Name\[/d;s/^Name=.*/Name=$2/}" "$f"
 }
 rename nemo "File Explorer"
-rename org.x.editor "Notepad"
+rename org.gnome.TextEditor "Notepad"
 rename com.github.maoschanz.drawing "Paint"
-rename pix "Photos"
+rename org.gnome.eog "Photos"
 rename org.gnome.Screenshot "Snipping Tool"
 rename org.gnome.Cheese "Camera"
 rename org.gnome.SystemMonitor "Task Manager"
